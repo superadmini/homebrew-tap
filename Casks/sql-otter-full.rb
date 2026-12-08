@@ -1,13 +1,13 @@
 cask "sql-otter-full" do
-  version "1.2.1,30448"
+  version "1.2.2,30496"
 
   on_arm do
-    sha256 "9c3b0860112d272a6ee517e9b6e0157476bfb45ba77fdcbd43cbf1b6a821173f"
+    sha256 "c65b686d78f8b8da10003b9c5f0d755a4aceb19ab75f1d18673d90347d288122"
 
     url "https://www.sqlotter.com/downloads/releases/#{version.csv.second}/macos-arm/SqlOtter-#{version.csv.first}-#{version.csv.second}-macos-arm-full.dmg"
   end
   on_intel do
-    sha256 "8b26b07cca9c1d688dc5d4405fc4093b27694e0b66d91d364786aa35ad4a4963"
+    sha256 "c838145a83012b41d3fafb8b1d24a944bceef8d29f9fa7712b781905d1ad93d7"
 
     url "https://www.sqlotter.com/downloads/releases/#{version.csv.second}/macos-x64/SqlOtter-#{version.csv.first}-#{version.csv.second}-macos-x64-full.dmg"
   end
